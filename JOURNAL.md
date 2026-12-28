@@ -10,3 +10,16 @@ I am done with the schematics! This took a lot of time because I was changing my
 <img width="1109" height="341" alt="image" src="https://github.com/user-attachments/assets/248bf8ba-45bd-4d9f-abeb-53c070b76f1e" />
 
 ** Total time spent: 2h**
+
+# December 25: Changed layout
+
+I taught of doing a 80% keyboard at first, but I felt that a 75% keyboard is a better fit. I had to delete some keys and rewire the schematics. I also added spacers and decided that I will be doing the tray mount.
+<img width="1570" height="699" alt="image" src="https://github.com/user-attachments/assets/7cae0ff1-20e1-4451-8c7a-6971ac228de0" />
+
+** Total time spent: 45min**
+
+# December 26: First PCB placement
+It was tedious placing all of the keys in a perfect order. I had to search up the sizes of keys that do not need spacers but are bigger than 1u for example the windows key.
+<img width="1312" height="506" alt="Screenshot 2026-12-26 150734" src="https://github.com/user-attachments/assets/ce4f9f7f-d10e-4170-87f5-aed813d76070" />
+
+** Total time spent: 2.5h **
