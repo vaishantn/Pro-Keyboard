@@ -23,3 +23,9 @@ It was tedious placing all of the keys in a perfect order. I had to search up th
 <img width="1312" height="506" alt="Screenshot 2026-12-26 150734" src="https://github.com/user-attachments/assets/ce4f9f7f-d10e-4170-87f5-aed813d76070" />
 
 ** Total time spent: 2.5h **
+
+# December 27: Replacing the keys
+As you have noticed the first PCB placement blue lines are not in ordered, so I have replaced to the keys so that they are organized. I have also aligned the Raspberry Pi Pico and drew the edge cuts.
+<img width="1091" height="480" alt="image" src="https://github.com/user-attachments/assets/698e9ea7-1b5e-458d-a38f-dd14e6051320" />
+
+** Total time spent: 2h **
