@@ -29,3 +29,8 @@ As you have noticed the first PCB placement blue lines are not in ordered, so I 
 <img width="1091" height="480" alt="image" src="https://github.com/user-attachments/assets/698e9ea7-1b5e-458d-a38f-dd14e6051320" />
 
 ** Total time spent: 2h **
+
+# December 30: Done wiring the PCB
+It has been easier than expected to wire the keyboard since it had a lot of components. I basically completed the pcb part i just need to make a 3d version of it for the later steps.
+<img width="734" height="341" alt="image" src="https://github.com/user-attachments/assets/78f14cf2-c3d9-4bd1-b80f-b220dd67b7cb" />
+** Total Time spent: 1h **
